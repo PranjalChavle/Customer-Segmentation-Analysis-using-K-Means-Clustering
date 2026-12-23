@@ -140,18 +140,18 @@ The analysis includes:
 
 ## Project Structure
 
+## Project Structure
+
+```text
 Customer-Segmentation-Analysis/
-│
 ├── Customer_Segmentation_Analysis.ipynb
-│
 ├── Visualisations/
 │   └── Customer_Segment_Distribution.png
-│
 ├── Results/
 │   ├── Combined_Cluster_Results.csv
 │   └── Customer_Segment_Summary.csv
-│
 └── README.md
+```
 
 ## How to Run the Project
 * Clone or download this repository.
