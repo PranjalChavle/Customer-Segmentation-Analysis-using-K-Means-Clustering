@@ -18,9 +18,9 @@ This project was completed as part of the Oasis Infobyte Data Analytics Internsh
 * The dataset includes customer information, transaction details, order dates, sales values, product information, customer lifetime value, payment details and purchasing behaviour.
 * Dataset source: [Kaggle – E-Commerce Sales Analytics Dataset (150K+ Transactions)](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics?resource=download)
 * Dataset details:
--- Original transaction records: 138,116
--- Customers with completed transactions: 24,748
--- Currency groups: 7
--- Analysis period: 2021–2025
+   - Original transaction records: 138,116
+   - Customers with completed transactions: 24,748
+   - Currency groups: 7
+   - Analysis period: 2021–2025
 
 Note: The dataset contains simulated data and does not represent actual commercial customer transactions.
