@@ -1,0 +1,2 @@
+# Customer-Segmentation-Analysis-using-K-Means-Clustering
+This project focuses on analysing and segmenting e-commerce customers based on their purchasing behaviour using RFM Analysis and K-Means Clustering.  The objective is to identify distinct customer groups and generate actionable business insights that can support targeted marketing campaigns, customer retention and data-driven decision-making.
