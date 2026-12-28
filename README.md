@@ -180,8 +180,10 @@ The findings provide a foundation for developing targeted marketing strategies, 
 
 ## Author
 
-Pranjal Chavle
-
-Data Analyst | Data Analytics | Business Intelligence
-
+---
+**Pranjal Chavle**  
+**Internship:** Oasis Infobyte  
+**Project:** Task 2 – Customer-Segmentation-Analysis
+**Domain:** Data Analytics
+[Github](/https://github.com/PranjalChavle)
 [LinkedIn](https://www.linkedin.com/in/pranjal-chavle-35abb11bb/)
